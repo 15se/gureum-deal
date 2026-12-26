@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>구름이네 겨울창고 | 꿀템·살림 특가</title>
+  <meta name="description" content="쇼츠에서 본 번호로 바로 찾는 구름이네 겨울창고. 구름꿀템 먹거리와 구름살림 생활용품 최저가 모음.">
+  <meta property="og:title" content="구름이네 겨울창고 | 꿀템·살림 특가">
+  <meta property="og:description" content="번호만 치면 바로 나오는 겨울 특가 창고 — 구름꿀템 · 구름살림">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="snow-layer" aria-hidden="true">
+    <span class="flake f1">❄</span>
+    <span class="flake f2">•</span>
+    <span class="flake f3">❅</span>
+    <span class="flake f4">•</span>
+    <span class="flake f5">❄</span>
+    <span class="flake f6">•</span>
+    <span class="flake f7">❅</span>
+    <span class="flake f8">•</span>
+  </div>
+
+  <div class="top-ribbon">
+    ✱ 이 페이지는 토스쇼핑 쉐어링크 및 쿠팡파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다.
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" id="top">
+        <span class="brand-badge" aria-hidden="true">🎄</span>
+        <span class="brand-copy">
+          <strong>구름이네 겨울창고</strong>
+          <small>구름꿀템 · 구름살림</small>
+        </span>
+      </a>
+      <nav class="header-links">
+        <button class="nav-btn ghost view-toggle" id="viewToggle" type="button" aria-label="화면 크기 전환">💻 PC</button>
+        <a class="nav-btn gold" href="https://toss.shopping/_m/ZUtm9kSx" target="_blank" rel="noopener noreferrer">토스쇼핑 홈 ↗</a>
+        <a class="nav-btn ghost" href="https://link.inpock.co.kr/gangyunseog937" target="_blank" rel="noopener noreferrer">인포크</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Cozy Winter Hero with Instant Number Search -->
+    <section class="winter-hero">
+      <div class="hero-left">
+        <div class="season-pill">❄️ WINTER SPECIAL · <span id="updatedAt">2026.12.26</span> 업데이트</div>
+        <h1>쇼츠에서 본 <span class="gold-text">번호</span>,<br>여기서 바로 꺼내가세요</h1>
+        <p class="hero-sub">추운 겨울 집에 쟁여두기 좋은 먹거리와 살림템을<br>직접 골라 따뜻하게 채워두는 구름이네 창고예요.</p>
+
+        <div class="hero-search">
+          <input id="searchInput" type="search" placeholder="예: 38, 37, 수세미, 꼬막, 물티슈…" autocomplete="off" aria-label="번호 또는 상품명 검색">
+          <button type="button" id="clearSearch" class="clear-btn" hidden>지우기</button>
+        </div>
+        <div class="quick-nums" id="quickNums" aria-label="인기 번호 빠른 이동">
+          <span>바로 찾기</span>
+          <button type="button" data-q="38">#38 수세미</button>
+          <button type="button" data-q="37">#37 찰순대</button>
+          <button type="button" data-q="36">#36 물티슈</button>
+          <button type="button" data-q="33">#33 배수구</button>
+          <button type="button" data-q="16">#16 쪽파김치</button>
+        </div>
+      </div>
+
+      <div class="hero-right" id="spotlightCard" aria-label="방금 쇼츠에 올라온 신상"></div>
+    </section>
+
+    <!-- Cozy Shelf Tabs -->
+    <section class="shelf-bar" aria-label="창고 코너 선택">
+      <div class="shelf-tabs" id="catChips">
+        <button class="shelf-tab active" data-cat="all" type="button">🎁 전체 창고</button>
+        <button class="shelf-tab" data-cat="food" type="button">🍲 구름꿀템 · 먹거리</button>
+        <button class="shelf-tab" data-cat="living" type="button">🧼 구름살림 · 생활</button>
+        <button class="shelf-tab" data-cat="lowest" type="button">🔥 30/60일 최저가</button>
+        <button class="shelf-tab" data-cat="flash" type="button">⚡ 선착순</button>
+      </div>
+      <div class="shelf-controls">
+        <select id="sortSelect" class="sort-select" aria-label="정렬">
+          <option value="latest">최신 번호순</option>
+          <option value="discount">할인율 높은순</option>
+          <option value="price">낮은 가격순</option>
+          <option value="reviews">후기 많은순</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- Split Shelves on default view -->
+    <div id="curatedShelves">
+      <section class="shelf-section">
+        <div class="shelf-head">
+          <h2>🧼 구름살림 · 겨울 살림 코너</h2>
+          <button class="more-link" type="button" data-jump-cat="living">살림템만 보기 →</button>
+        </div>
+        <div class="shelf-grid" id="livingShelf"></div>
+      </section>
+
+      <section class="shelf-section">
+        <div class="shelf-head">
+          <h2>🍲 구름꿀템 · 따끈한 먹거리 코너</h2>
+          <button class="more-link" type="button" data-jump-cat="food">먹거리만 보기 →</button>
+        </div>
+        <div class="shelf-grid" id="foodShelf"></div>
+      </section>
+    </div>
+
+    <!-- Full Catalog -->
+    <section class="shelf-section">
+      <div class="shelf-head">
+        <div>
+          <h2 id="allTitle">🎁 창고 전체 목록</h2>
+          <p class="shelf-count" id="allCount">총 0개</p>
+        </div>
+      </div>
+      <div class="catalog-list" id="allGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>
+        <p>찾으시는 번호나 상품이 창고에 없어요.</p>
+        <button type="button" id="resetBtn" class="reset-btn">전체 보기</button>
+      </div>
+    </section>
+
+    <!-- Winter Footer Callout -->
+    <section class="santa-banner">
+      <div>
+        <div class="santa-kicker">매일 30초 특가 영상</div>
+        <strong>구름꿀템 · 구름살림 유튜브에서 만나요</strong>
+        <p>가격과 재고는 실시간으로 변동되니 구매 전 토스 앱에서 한 번 더 확인해 주세요.</p>
+      </div>
+      <div class="santa-btns">
+        <a href="https://www.youtube.com/@gangyunseog937/shorts" target="_blank" rel="noopener noreferrer">🍲 구름꿀템 쇼츠</a>
+        <a href="https://www.youtube.com/@구름살림937/shorts" target="_blank" rel="noopener noreferrer">🧼 구름살림 쇼츠</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>🎄 구름이네 겨울창고</span>
+      <span>토스쇼핑 쉐어링크 · 쿠팡파트너스(준비중)</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

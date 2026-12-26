@@ -1,0 +1,225 @@
+(() => {
+  const state = {
+    deals: [],
+    cat: "all",
+    q: "",
+    sort: "latest"
+  };
+
+  const els = {
+    updatedAt: document.getElementById("updatedAt"),
+    spotlightCard: document.getElementById("spotlightCard"),
+    curatedShelves: document.getElementById("curatedShelves"),
+    livingShelf: document.getElementById("livingShelf"),
+    foodShelf: document.getElementById("foodShelf"),
+    allGrid: document.getElementById("allGrid"),
+    allTitle: document.getElementById("allTitle"),
+    allCount: document.getElementById("allCount"),
+    emptyState: document.getElementById("emptyState"),
+    searchInput: document.getElementById("searchInput"),
+    clearSearch: document.getElementById("clearSearch"),
+    sortSelect: document.getElementById("sortSelect"),
+    resetBtn: document.getElementById("resetBtn"),
+    viewToggle: document.getElementById("viewToggle")
+  };
+
+  function applyViewMode(mode) {
+    document.body.classList.remove("force-mobile", "force-pc");
+    if (mode === "mobile") {
+      document.body.classList.add("force-mobile");
+      if (els.viewToggle) els.viewToggle.textContent = "💻 PC 버전";
+    } else if (mode === "pc") {
+      document.body.classList.add("force-pc");
+      if (els.viewToggle) els.viewToggle.textContent = "📱 모바일";
+    } else {
+      if (els.viewToggle) els.viewToggle.textContent = window.innerWidth >= 768 ? "📱 모바일" : "💻 PC 버전";
+    }
+  }
+
+  let viewMode = sessionStorage.getItem("gureum_view") || "auto";
+  applyViewMode(viewMode);
+  if (els.viewToggle) {
+    els.viewToggle.addEventListener("click", () => {
+      const currentlyWide = document.body.classList.contains("force-pc") || (!document.body.classList.contains("force-mobile") && window.innerWidth >= 768);
+      viewMode = currentlyWide ? "mobile" : "pc";
+      sessionStorage.setItem("gureum_view", viewMode);
+      applyViewMode(viewMode);
+    });
+  }
+
+  function won(n) {
+    return typeof n === "number" ? n.toLocaleString("ko-KR") + "원" : null;
+  }
+
+  function renderSpotlight(list) {
+    if (!list.length) return;
+    const latest = [...list].sort((a, b) => b.num - a.num)[0];
+    els.spotlightCard.innerHTML = `
+      <a class="spotlight" href="${latest.url}" target="_blank" rel="noopener noreferrer">
+        <div class="spotlight-top">
+          <span>🎁 방금 쇼츠에 올라온 신상</span>
+          <span>#${latest.num}</span>
+        </div>
+        <div class="spotlight-body">
+          <img src="${latest.image}" alt="${latest.title}">
+          <div class="spotlight-info">
+            <span class="spotlight-tag">${latest.category === "living" ? "구름살림" : "구름꿀템"}</span>
+            <h3>${latest.title}</h3>
+            <div class="spotlight-price">
+              ${latest.discount ? `<span class="d">${latest.discount}%</span>` : ""}
+              <span class="p">${latest.price ? won(latest.price) : "특가 보기 ↗"}</span>
+            </div>
+          </div>
+        </div>
+      </a>
+    `;
+  }
+
+  function shelfCardHTML(d) {
+    return `
+      <a class="shelf-card" href="${d.url}" target="_blank" rel="noopener noreferrer">
+        <div class="sc-img">
+          <img src="${d.image}" alt="${d.title}" loading="lazy">
+          <span class="sc-num">#${d.num}</span>
+          ${d.discount ? `<span class="sc-disc">-${d.discount}%</span>` : ""}
+        </div>
+        <div class="sc-body">
+          <h3 class="sc-title">${d.title}</h3>
+          <div class="sc-price ${d.price ? "" : "check"}">${d.price ? won(d.price) : "토스 앱 확인 ↗"}</div>
+          <div class="sc-sub">${d.rating ? `★ ${d.rating.toFixed(1)}` : (d.unit_note || "")}${d.reviews ? ` · 리뷰 ${d.reviews.toLocaleString("ko-KR")}` : ""}</div>
+        </div>
+      </a>
+    `;
+  }
+
+  function rowHTML(d) {
+    const chLabel = d.category === "living" ? "구름살림" : "구름꿀템";
+    const extraBadges = (d.badges || [])
+      .filter(b => /최저가|선착순|1위/.test(b))
+      .slice(0, 2)
+      .map(b => `<span class="mini-tag ${/최저가|1위/.test(b) ? "red" : "gold"}">${b}</span>`)
+      .join("");
+
+    return `
+      <a class="list-row" href="${d.url}" target="_blank" rel="noopener noreferrer">
+        <img class="lr-img" src="${d.image}" alt="${d.title}" loading="lazy">
+        <div class="lr-body">
+          <div class="lr-badges">
+            <span class="mini-tag num">#${d.num}</span>
+            <span class="mini-tag">${chLabel}</span>
+            ${extraBadges}
+          </div>
+          <div class="lr-title">${d.title}</div>
+          <div class="lr-meta">
+            ${d.price ? `<strong>${d.discount ? `${d.discount}% ` : ""}${won(d.price)}</strong>` : `<strong>토스 앱에서 확인</strong>`}
+            ${d.original_price ? `<span class="orig">${won(d.original_price)}</span>` : ""}
+            <span class="note">${d.unit_note || ""}</span>
+          </div>
+        </div>
+        <span class="lr-go">보기 ↗</span>
+      </a>
+    `;
+  }
+
+  function filtered() {
+    const q = state.q.trim().toLowerCase().replace(/^#/, "");
+    let list = state.deals.filter(d => {
+      if (state.cat === "food" && d.category !== "food") return false;
+      if (state.cat === "living" && d.category !== "living") return false;
+      if (state.cat === "lowest" && !(d.sections || []).includes("lowest")) return false;
+      if (state.cat === "flash" && !(d.sections || []).includes("flash")) return false;
+      if (q) {
+        const hay = `${d.num} ${d.title} ${(d.badges || []).join(" ")} ${d.unit_note || ""}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    if (state.sort === "latest") list.sort((a, b) => b.num - a.num);
+    else if (state.sort === "discount") list.sort((a, b) => (b.discount || 0) - (a.discount || 0) || b.num - a.num);
+    else if (state.sort === "price") list.sort((a, b) => (a.price || 9999999) - (b.price || 9999999) || b.num - a.num);
+    else if (state.sort === "reviews") list.sort((a, b) => (b.reviews || 0) - (a.reviews || 0) || b.num - a.num);
+    return list;
+  }
+
+  function setCat(cat) {
+    state.cat = cat;
+    document.querySelectorAll(".shelf-tab").forEach(b => b.classList.toggle("active", b.dataset.cat === cat));
+    render();
+  }
+
+  function render() {
+    const isDefault = state.cat === "all" && !state.q.trim() && state.sort === "latest";
+    els.curatedShelves.hidden = !isDefault;
+    els.clearSearch.hidden = !state.q.trim();
+
+    if (isDefault) {
+      const living = state.deals.filter(d => d.category === "living").sort((a, b) => b.num - a.num).slice(0, 4);
+      const food = state.deals.filter(d => d.category === "food").sort((a, b) => b.num - a.num).slice(0, 4);
+      els.livingShelf.innerHTML = living.map(shelfCardHTML).join("");
+      els.foodShelf.innerHTML = food.map(shelfCardHTML).join("");
+    }
+
+    const list = filtered();
+    els.allTitle.textContent = isDefault ? "🎁 창고 전체 목록" : "🔎 찾은 상품";
+    els.allCount.textContent = `총 ${list.length}개`;
+    els.allGrid.innerHTML = list.map(rowHTML).join("");
+    els.emptyState.hidden = list.length > 0;
+  }
+
+  document.querySelectorAll(".shelf-tab").forEach(btn => {
+    btn.addEventListener("click", () => setCat(btn.dataset.cat));
+  });
+
+  document.querySelectorAll("[data-jump-cat]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      setCat(btn.dataset.jumpCat);
+      els.allTitle.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
+
+  document.querySelectorAll("[data-q]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      state.q = btn.dataset.q;
+      els.searchInput.value = btn.dataset.q;
+      render();
+      els.allTitle.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
+
+  els.searchInput.addEventListener("input", e => {
+    state.q = e.target.value;
+    render();
+  });
+
+  els.clearSearch.addEventListener("click", () => {
+    state.q = "";
+    els.searchInput.value = "";
+    render();
+  });
+
+  els.sortSelect.addEventListener("change", e => {
+    state.sort = e.target.value;
+    render();
+  });
+
+  els.resetBtn.addEventListener("click", () => {
+    state.q = "";
+    state.sort = "latest";
+    els.searchInput.value = "";
+    els.sortSelect.value = "latest";
+    setCat("all");
+  });
+
+  fetch("data/deals.json")
+    .then(r => r.json())
+    .then(data => {
+      state.deals = data.deals || [];
+      if (data.updated_at) els.updatedAt.textContent = data.updated_at.split(" ")[0];
+      renderSpotlight(state.deals);
+      render();
+    })
+    .catch(() => {
+      els.allCount.textContent = "상품 목록을 불러오지 못했어요.";
+    });
+})();

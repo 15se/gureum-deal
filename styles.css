@@ -140,6 +140,8 @@ body {
 .header-links {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
   gap: 6px;
 }
 .nav-btn {
@@ -149,6 +151,25 @@ body {
   padding: 7px 11px;
   border-radius: 999px;
   white-space: nowrap;
+}
+.nav-btn.yt {
+  background: rgba(220, 38, 38, 0.92);
+  color: #fff;
+}
+.nav-btn.yt:hover {
+  background: #dc2626;
+}
+@media (max-width: 720px) {
+  .header-inner {
+    height: auto;
+    padding: 10px 0;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  .header-links {
+    width: 100%;
+    justify-content: flex-start;
+  }
 }
 @media (max-width: 480px) {
   .brand-copy small { display: none; }
@@ -171,6 +192,15 @@ body {
 /* Manual PC / Mobile preview toggle */
 body.force-mobile .container {
   max-width: 430px;
+}
+body.force-mobile .header-inner {
+  height: auto;
+  padding: 10px 0;
+  flex-wrap: wrap;
+}
+body.force-mobile .header-links {
+  width: 100%;
+  justify-content: flex-start;
 }
 body.force-mobile .winter-hero {
   grid-template-columns: 1fr;

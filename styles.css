@@ -234,8 +234,22 @@ body.force-mobile .winter-hero {
 body.force-mobile .shelf-grid {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
+body.force-mobile .lr-img {
+  width: 62px;
+  height: 62px;
+}
+body.force-mobile .lr-title {
+  white-space: normal;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+body.force-mobile .lr-go {
+  display: none;
+}
 body.force-mobile .catalog-list {
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
 }
 body.force-pc .container {
   max-width: 1180px;
@@ -612,13 +626,16 @@ body.force-pc .catalog-list {
   gap: 10px;
 }
 @media (max-width: 720px) {
-  .catalog-list { grid-template-columns: 1fr; }
+  .catalog-list { grid-template-columns: minmax(0, 1fr); }
 }
 .list-row {
   display: flex;
   align-items: center;
   gap: 12px;
   padding: 11px;
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
   text-decoration: none;
   color: inherit;
   background: var(--cream);
@@ -642,6 +659,7 @@ body.force-pc .catalog-list {
 .lr-body {
   flex: 1;
   min-width: 0;
+  overflow: hidden;
 }
 .lr-badges {
   display: flex;
@@ -678,9 +696,26 @@ body.force-pc .catalog-list {
 .lr-title {
   font-size: 14px;
   font-weight: 700;
+  line-height: 1.35;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+}
+@media (max-width: 720px) {
+  .lr-img {
+    width: 62px;
+    height: 62px;
+  }
+  .lr-title {
+    white-space: normal;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .lr-go {
+    display: none;
+  }
 }
 .lr-meta {
   font-size: 13px;

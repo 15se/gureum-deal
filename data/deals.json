@@ -1,7 +1,7 @@
 {
   "brand": "구름모아",
   "tagline": "구름꿀템 · 구름살림 오늘의 쇼핑 특가",
-  "updated_at": "2026.12.26 21:00 KST",
+  "updated_at": "2026.12.26 21:05 KST",
   "home_url": "https://toss.shopping/_m/ZUtm9kSx",
   "inpock_url": "https://link.inpock.co.kr/gangyunseog937",
   "youtube_food": "https://www.youtube.com/@gangyunseog937/shorts",
@@ -17,8 +17,15 @@
       "discount": 65,
       "rating": 4.7,
       "reviews": 1674,
-      "badges": ["65% 할인", "일회용수세미 1위", "무료배송"],
-      "sections": ["featured", "all"],
+      "badges": [
+        "65% 할인",
+        "일회용수세미 1위",
+        "무료배송"
+      ],
+      "sections": [
+        "featured",
+        "all"
+      ],
       "unit_note": "1매당 약 34원",
       "url": "https://toss.shopping/_m/lA4NTc4n",
       "image": "assets/38.jpg",
@@ -34,8 +41,16 @@
       "discount": 64,
       "rating": 4.6,
       "reviews": 4514,
-      "badges": ["60일 최저가", "순대 1위", "무료배송"],
-      "sections": ["featured", "lowest", "all"],
+      "badges": [
+        "60일 최저가",
+        "순대 1위",
+        "무료배송"
+      ],
+      "sections": [
+        "featured",
+        "lowest",
+        "all"
+      ],
       "unit_note": "총 900g",
       "url": "https://toss.shopping/_m/F6JflgoA",
       "image": "assets/37.jpg",
@@ -51,8 +66,17 @@
       "discount": 38,
       "rating": 4.7,
       "reviews": 37317,
-      "badges": ["선착순특가", "30일 최저가", "무료배송"],
-      "sections": ["featured", "flash", "lowest", "all"],
+      "badges": [
+        "선착순특가",
+        "30일 최저가",
+        "무료배송"
+      ],
+      "sections": [
+        "featured",
+        "flash",
+        "lowest",
+        "all"
+      ],
       "unit_note": "1팩당 971원",
       "url": "https://toss.shopping/_m/JcblZiZh",
       "image": "assets/36.jpg",
@@ -68,8 +92,14 @@
       "discount": null,
       "rating": 4.9,
       "reviews": 7995,
-      "badges": ["꼬막 10위", "무료배송"],
-      "sections": ["featured", "all"],
+      "badges": [
+        "꼬막 10위",
+        "무료배송"
+      ],
+      "sections": [
+        "featured",
+        "all"
+      ],
       "unit_note": "직접 삶기용",
       "url": "https://toss.shopping/_m/fJPCYv48",
       "image": "assets/35.jpg",
@@ -85,8 +115,12 @@
       "discount": null,
       "rating": 4.3,
       "reviews": 3592,
-      "badges": ["무료배송"],
-      "sections": ["all"],
+      "badges": [
+        "무료배송"
+      ],
+      "sections": [
+        "all"
+      ],
       "unit_note": "바로 먹는 무침",
       "url": "https://toss.shopping/_m/hln2bC5s",
       "image": "assets/34.jpg",
@@ -102,8 +136,16 @@
       "discount": 70,
       "rating": 4.8,
       "reviews": 18,
-      "badges": ["70% 할인", "30일 최저가", "무료배송"],
-      "sections": ["featured", "lowest", "all"],
+      "badges": [
+        "70% 할인",
+        "30일 최저가",
+        "무료배송"
+      ],
+      "sections": [
+        "featured",
+        "lowest",
+        "all"
+      ],
       "unit_note": "1개당 약 454원",
       "url": "https://toss.shopping/_m/HBCho6wp",
       "image": "assets/33.jpg",
@@ -119,8 +161,14 @@
       "discount": null,
       "rating": 4.7,
       "reviews": 8374,
-      "badges": ["유정란 3위", "무료배송"],
-      "sections": ["featured", "all"],
+      "badges": [
+        "유정란 3위",
+        "무료배송"
+      ],
+      "sections": [
+        "featured",
+        "all"
+      ],
       "unit_note": "1구당 약 304원",
       "url": "https://toss.shopping/_m/1kEmU21p",
       "image": "assets/32.jpg",
@@ -136,8 +184,15 @@
       "discount": null,
       "rating": 4.7,
       "reviews": 2204,
-      "badges": ["선착순 1,000개", "쿠키 2위", "무료배송"],
-      "sections": ["flash", "all"],
+      "badges": [
+        "선착순 1,000개",
+        "쿠키 2위",
+        "무료배송"
+      ],
+      "sections": [
+        "flash",
+        "all"
+      ],
       "unit_note": "1개당 1,783원",
       "url": "https://toss.shopping/_m/tlOV3uXB",
       "image": "assets/31.jpg",
@@ -153,8 +208,16 @@
       "discount": 71,
       "rating": 4.8,
       "reviews": 103,
-      "badges": ["71% 할인", "30일 최저가", "무료배송"],
-      "sections": ["featured", "lowest", "all"],
+      "badges": [
+        "71% 할인",
+        "30일 최저가",
+        "무료배송"
+      ],
+      "sections": [
+        "featured",
+        "lowest",
+        "all"
+      ],
       "unit_note": "곰팡이세정제 5위",
       "url": "https://toss.shopping/_m/FH5VhKau",
       "image": "assets/30.jpg",
@@ -170,8 +233,12 @@
       "discount": null,
       "rating": null,
       "reviews": null,
-      "badges": ["특가"],
-      "sections": ["all"],
+      "badges": [
+        "특가"
+      ],
+      "sections": [
+        "all"
+      ],
       "unit_note": "",
       "url": "https://toss.shopping/_m/nPZt1TFg",
       "image": "assets/29.jpg"
@@ -186,8 +253,14 @@
       "discount": null,
       "rating": 4.6,
       "reviews": 1182,
-      "badges": ["60일 최저가", "무료배송"],
-      "sections": ["lowest", "all"],
+      "badges": [
+        "60일 최저가",
+        "무료배송"
+      ],
+      "sections": [
+        "lowest",
+        "all"
+      ],
       "unit_note": "총 1.2kg",
       "url": "https://toss.shopping/_m/f2ziwPet",
       "image": "assets/28.jpg",
@@ -203,8 +276,14 @@
       "discount": null,
       "rating": null,
       "reviews": null,
-      "badges": ["30일 최저가", "무료배송"],
-      "sections": ["lowest", "all"],
+      "badges": [
+        "30일 최저가",
+        "무료배송"
+      ],
+      "sections": [
+        "lowest",
+        "all"
+      ],
       "unit_note": "총 660g",
       "url": "https://toss.shopping/_m/N3Gu9YTr",
       "image": "assets/27.jpg",
@@ -220,8 +299,15 @@
       "discount": null,
       "rating": null,
       "reviews": null,
-      "badges": ["60일 최저가", "무료배송"],
-      "sections": ["featured", "lowest", "all"],
+      "badges": [
+        "60일 최저가",
+        "무료배송"
+      ],
+      "sections": [
+        "featured",
+        "lowest",
+        "all"
+      ],
       "unit_note": "총 2kg",
       "url": "https://toss.shopping/_m/biM4psiy",
       "image": "assets/26.jpg",
@@ -237,8 +323,12 @@
       "discount": null,
       "rating": null,
       "reviews": null,
-      "badges": ["무료배송"],
-      "sections": ["all"],
+      "badges": [
+        "무료배송"
+      ],
+      "sections": [
+        "all"
+      ],
       "unit_note": "총 2kg",
       "url": "https://toss.shopping/_m/XWdeZTu6",
       "image": "assets/24.jpg",
@@ -254,8 +344,12 @@
       "discount": null,
       "rating": null,
       "reviews": null,
-      "badges": ["무료배송"],
-      "sections": ["all"],
+      "badges": [
+        "무료배송"
+      ],
+      "sections": [
+        "all"
+      ],
       "unit_note": "총 5kg",
       "url": "https://toss.shopping/_m/PTt380EA",
       "image": "assets/23.jpg",
@@ -271,8 +365,13 @@
       "discount": null,
       "rating": null,
       "reviews": null,
-      "badges": ["인기 쇼츠", "무료배송"],
-      "sections": ["all"],
+      "badges": [
+        "인기 쇼츠",
+        "무료배송"
+      ],
+      "sections": [
+        "all"
+      ],
       "unit_note": "대용량 5kg",
       "url": "https://toss.shopping/_m/3XXK8HBw",
       "image": "assets/22.jpg",
@@ -288,8 +387,12 @@
       "discount": null,
       "rating": null,
       "reviews": null,
-      "badges": ["특가"],
-      "sections": ["all"],
+      "badges": [
+        "특가"
+      ],
+      "sections": [
+        "all"
+      ],
       "unit_note": "토스 앱에서 가격 확인",
       "url": "https://toss.shopping/_m/fTz6G5y6",
       "image": "assets/21.jpg",
@@ -305,8 +408,12 @@
       "discount": null,
       "rating": null,
       "reviews": null,
-      "badges": ["특가"],
-      "sections": ["all"],
+      "badges": [
+        "특가"
+      ],
+      "sections": [
+        "all"
+      ],
       "unit_note": "토스 앱에서 가격 확인",
       "url": "https://toss.shopping/_m/xjG1PJA6",
       "image": "assets/20.jpg"
@@ -321,8 +428,13 @@
       "discount": null,
       "rating": null,
       "reviews": null,
-      "badges": ["인기 쇼츠", "특가"],
-      "sections": ["all"],
+      "badges": [
+        "인기 쇼츠",
+        "특가"
+      ],
+      "sections": [
+        "all"
+      ],
       "unit_note": "토스 앱에서 가격 확인",
       "url": "https://toss.shopping/_m/X1RwC2R7",
       "image": "assets/19.jpg"
@@ -337,8 +449,13 @@
       "discount": null,
       "rating": null,
       "reviews": null,
-      "badges": ["인기 쇼츠", "특가"],
-      "sections": ["all"],
+      "badges": [
+        "인기 쇼츠",
+        "특가"
+      ],
+      "sections": [
+        "all"
+      ],
       "unit_note": "토스 앱에서 가격 확인",
       "url": "https://toss.shopping/_m/fxVzgpMw",
       "image": "assets/18.jpg"
@@ -353,8 +470,12 @@
       "discount": null,
       "rating": null,
       "reviews": null,
-      "badges": ["특가"],
-      "sections": ["all"],
+      "badges": [
+        "특가"
+      ],
+      "sections": [
+        "all"
+      ],
       "unit_note": "토스 앱에서 가격 확인",
       "url": "https://toss.shopping/_m/b0XL3Z6t",
       "image": "assets/17.jpg"
@@ -369,27 +490,16 @@
       "discount": null,
       "rating": null,
       "reviews": null,
-      "badges": ["조회수 1위", "특가"],
-      "sections": ["all"],
+      "badges": [
+        "조회수 1위",
+        "특가"
+      ],
+      "sections": [
+        "all"
+      ],
       "unit_note": "토스 앱에서 가격 확인",
       "url": "https://toss.shopping/_m/bGpJ7peA",
       "image": "assets/16.jpg"
-    },
-    {
-      "num": 15,
-      "mall": "coupang",
-      "category": "living",
-      "title": "핫타임 핫팩 보온대 160g 50개",
-      "price": 25800,
-      "original_price": null,
-      "discount": null,
-      "rating": null,
-      "reviews": null,
-      "badges": ["쿠팡"],
-      "sections": ["all"],
-      "unit_note": "",
-      "url": "https://link.coupang.com/a/jCZm4CxmMv",
-      "image": "assets/15.jpg"
     },
     {
       "num": 14,
@@ -401,8 +511,13 @@
       "discount": null,
       "rating": null,
       "reviews": null,
-      "badges": ["클릭 1위", "특가"],
-      "sections": ["all"],
+      "badges": [
+        "클릭 1위",
+        "특가"
+      ],
+      "sections": [
+        "all"
+      ],
       "unit_note": "토스 앱에서 가격 확인",
       "url": "https://toss.shopping/_m/HcIWVP0k",
       "image": "assets/14.jpg"
@@ -417,8 +532,12 @@
       "discount": null,
       "rating": null,
       "reviews": null,
-      "badges": ["특가"],
-      "sections": ["all"],
+      "badges": [
+        "특가"
+      ],
+      "sections": [
+        "all"
+      ],
       "unit_note": "토스 앱에서 가격 확인",
       "url": "https://toss.shopping/_m/VlWRK9W8",
       "image": "assets/13.jpg"
@@ -433,8 +552,13 @@
       "discount": null,
       "rating": null,
       "reviews": null,
-      "badges": ["인기 쇼츠", "특가"],
-      "sections": ["all"],
+      "badges": [
+        "인기 쇼츠",
+        "특가"
+      ],
+      "sections": [
+        "all"
+      ],
       "unit_note": "토스 앱에서 가격 확인",
       "url": "https://toss.shopping/_m/3PTNZORn",
       "image": "assets/12.jpg"
@@ -449,8 +573,13 @@
       "discount": null,
       "rating": null,
       "reviews": null,
-      "badges": ["인기 쇼츠", "특가"],
-      "sections": ["all"],
+      "badges": [
+        "인기 쇼츠",
+        "특가"
+      ],
+      "sections": [
+        "all"
+      ],
       "unit_note": "토스 앱에서 가격 확인",
       "url": "https://toss.shopping/_m/dncqPNVd",
       "image": "assets/11.jpg"
@@ -465,27 +594,15 @@
       "discount": null,
       "rating": null,
       "reviews": null,
-      "badges": ["특가"],
-      "sections": ["all"],
+      "badges": [
+        "특가"
+      ],
+      "sections": [
+        "all"
+      ],
       "unit_note": "토스 앱에서 가격 확인",
       "url": "https://toss.shopping/_m/JfF5G8tq",
       "image": "assets/10.jpg"
-    },
-    {
-      "num": 9,
-      "mall": "toss",
-      "category": "food",
-      "title": "햇 과메기 10쪽 야채세트 590g",
-      "price": null,
-      "original_price": null,
-      "discount": null,
-      "rating": null,
-      "reviews": null,
-      "badges": ["특가"],
-      "sections": ["all"],
-      "unit_note": "토스 앱에서 가격 확인",
-      "url": "https://toss.shopping/_m/XL86w6B2",
-      "image": "assets/9.jpg"
     },
     {
       "num": 8,
@@ -497,8 +614,12 @@
       "discount": null,
       "rating": null,
       "reviews": null,
-      "badges": ["특가"],
-      "sections": ["all"],
+      "badges": [
+        "특가"
+      ],
+      "sections": [
+        "all"
+      ],
       "unit_note": "",
       "url": "https://toss.shopping/_m/JcXt17Ns",
       "image": "assets/8.jpg"
@@ -513,8 +634,12 @@
       "discount": null,
       "rating": null,
       "reviews": null,
-      "badges": ["특가"],
-      "sections": ["all"],
+      "badges": [
+        "특가"
+      ],
+      "sections": [
+        "all"
+      ],
       "unit_note": "",
       "url": "https://toss.shopping/_m/puzRvrVr",
       "image": "assets/7.jpg"
@@ -529,8 +654,12 @@
       "discount": null,
       "rating": null,
       "reviews": null,
-      "badges": ["특가"],
-      "sections": ["all"],
+      "badges": [
+        "특가"
+      ],
+      "sections": [
+        "all"
+      ],
       "unit_note": "",
       "url": "https://toss.shopping/_m/zMEaqSK2",
       "image": "assets/6.jpg"
@@ -545,8 +674,12 @@
       "discount": null,
       "rating": null,
       "reviews": null,
-      "badges": ["특가"],
-      "sections": ["all"],
+      "badges": [
+        "특가"
+      ],
+      "sections": [
+        "all"
+      ],
       "unit_note": "",
       "url": "https://toss.shopping/_m/JMqnSZju",
       "image": "assets/5.jpg"
@@ -561,8 +694,12 @@
       "discount": null,
       "rating": null,
       "reviews": null,
-      "badges": ["특가"],
-      "sections": ["all"],
+      "badges": [
+        "특가"
+      ],
+      "sections": [
+        "all"
+      ],
       "unit_note": "",
       "url": "https://toss.shopping/_m/XGBLMAt6",
       "image": "assets/4.jpg"
@@ -577,8 +714,12 @@
       "discount": null,
       "rating": null,
       "reviews": null,
-      "badges": ["특가"],
-      "sections": ["all"],
+      "badges": [
+        "특가"
+      ],
+      "sections": [
+        "all"
+      ],
       "unit_note": "",
       "url": "https://toss.shopping/_m/X0EmpAjp",
       "image": "assets/3.jpg"
@@ -593,8 +734,12 @@
       "discount": null,
       "rating": null,
       "reviews": null,
-      "badges": ["특가"],
-      "sections": ["all"],
+      "badges": [
+        "특가"
+      ],
+      "sections": [
+        "all"
+      ],
       "unit_note": "",
       "url": "https://toss.shopping/_m/5lz5ZJvc",
       "image": "assets/2.jpg"
@@ -609,8 +754,12 @@
       "discount": null,
       "rating": null,
       "reviews": null,
-      "badges": ["특가"],
-      "sections": ["all"],
+      "badges": [
+        "특가"
+      ],
+      "sections": [
+        "all"
+      ],
       "unit_note": "",
       "url": "https://toss.shopping/_m/NoJFoRBm",
       "image": "assets/1.jpg"
@@ -625,8 +774,13 @@
       "discount": null,
       "rating": null,
       "reviews": null,
-      "badges": ["겨울 추천", "특가"],
-      "sections": ["all"],
+      "badges": [
+        "겨울 추천",
+        "특가"
+      ],
+      "sections": [
+        "all"
+      ],
       "unit_note": "토스 앱에서 가격 확인",
       "url": "https://toss.shopping/_m/PbPCTxg1",
       "image": "assets/0.jpg"

@@ -1,12 +1,36 @@
 {
   "brand": "구름이네 특가창고",
   "tagline": "구름꿀템 · 구름살림 오늘의 쇼핑 특가",
-  "updated_at": "2026.12.27 07:45 KST",
+  "updated_at": "2026.12.27 08:20 KST",
   "home_url": "https://toss.shopping/_m/ZUtm9kSx",
   "inpock_url": "https://link.inpock.co.kr/gangyunseog937",
   "youtube_food": "https://www.youtube.com/@gangyunseog937/shorts",
   "youtube_living": "https://www.youtube.com/@구름살림937/shorts",
   "deals": [
+    {
+      "num": 40,
+      "mall": "toss",
+      "category": "living",
+      "title": "수뜰리에 클린 퍼퓸 포밍 핸드 워시, 블랑쉬향, 510ml, 2개",
+      "price": 6500,
+      "original_price": null,
+      "discount": null,
+      "rating": 4.8,
+      "reviews": 16003,
+      "badges": [
+        "내일도착",
+        "핸드워시 1위",
+        "선착순특가",
+        "무료배송"
+      ],
+      "sections": [
+        "featured",
+        "all"
+      ],
+      "unit_note": "1통당 3,250원",
+      "url": "https://toss.shopping/_m/1439zt1C",
+      "image": "assets/40.jpg"
+    },
     {
       "num": 39,
       "mall": "toss",

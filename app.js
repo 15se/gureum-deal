@@ -211,7 +211,7 @@
     setCat("all");
   });
 
-  fetch("data/deals.json")
+  fetch("data/deals.json?v=" + Date.now(), { cache: "no-store" })
     .then(r => r.json())
     .then(data => {
       state.deals = data.deals || [];

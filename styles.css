@@ -84,8 +84,11 @@ body {
 .f7 { left: 88%; font-size: 14px; animation-duration: 17s; animation-delay: 4s; }
 .f8 { left: 94%; font-size: 18px; animation-duration: 10s; animation-delay: 1.5s; }
 
-/* Disclosure ribbon */
+/* Disclosure ribbon (sticky only) */
 .top-ribbon {
+  position: sticky;
+  top: 0;
+  z-index: 35;
   background: var(--berry);
   color: #fff;
   text-align: center;
@@ -97,9 +100,6 @@ body {
 
 /* Header */
 .site-header {
-  position: sticky;
-  top: 0;
-  z-index: 30;
   background: color-mix(in srgb, var(--pine) 94%, transparent);
   backdrop-filter: blur(10px);
   color: #fff;

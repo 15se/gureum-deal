@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://15se.github.io/gureum-deal/sitemap.xml

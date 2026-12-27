@@ -52,27 +52,34 @@
   }
 
   function renderSpotlight(list) {
-    if (!list.length) return;
-    const latest = [...list].sort((a, b) => b.num - a.num)[0];
-    els.spotlightCard.innerHTML = `
-      <a class="spotlight" href="${latest.url}" target="_blank" rel="noopener noreferrer">
+    const latestOf = cat => [...list]
+      .filter(d => d.category === cat)
+      .sort((a, b) => b.num - a.num)[0];
+    // 왼쪽: 구름꿀템(food) 최신 1개 / 오른쪽: 구름살림(living) 최신 1개
+    const picks = [
+      { deal: latestOf("food"), slot: "food" },
+      { deal: latestOf("living"), slot: "living" }
+    ].filter(p => p.deal);
+    if (!picks.length) return;
+    els.spotlightCard.innerHTML = picks.map(({ deal, slot }) => `
+      <a class="spotlight" data-spot="${slot}" href="${deal.url}" target="_blank" rel="noopener noreferrer">
         <div class="spotlight-top">
-          <span>🎁 방금 쇼츠에 올라온 신상</span>
-          <span>#${latest.num}</span>
+          <span class="spot-label">🎁 방금 쇼츠에 올라온 신상</span>
+          <span class="spot-num">#${deal.num}</span>
         </div>
         <div class="spotlight-body">
-          <img src="${latest.image}" alt="${latest.title}">
+          <img src="${deal.image}" alt="${deal.title}">
           <div class="spotlight-info">
-            <span class="spotlight-tag">${latest.category === "living" ? "구름살림" : "구름꿀템"}</span>
-            <h3>${latest.title}</h3>
+            <span class="spotlight-tag">${deal.category === "living" ? "구름살림" : "구름꿀템"}</span>
+            <h3>${deal.title}</h3>
             <div class="spotlight-price">
-              ${latest.discount ? `<span class="d">${latest.discount}%</span>` : ""}
-              <span class="p">${latest.price ? won(latest.price) : "특가 보기 ↗"}</span>
+              ${deal.discount ? `<span class="d">${deal.discount}%</span>` : ""}
+              <span class="p">${deal.price ? won(deal.price) : "특가 보기 ↗"}</span>
             </div>
           </div>
         </div>
       </a>
-    `;
+    `).join("");
   }
 
   function shelfCardHTML(d) {

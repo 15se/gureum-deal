@@ -414,8 +414,10 @@ body.force-pc .catalog-list {
   .hero-notice-icon { font-size: 14px; }
 }
 
-/* Spotlight ticket cards: 꿀템(왼쪽) · 살림(오른쪽) 2칸 나란히 */
+/* Spotlight ticket cards: 꿀템(왼쪽) · 살림(오른쪽) 2칸 나란히, 히어로 전체 폭(노란 안내 바와 같은 좌우 끝) 채움 */
 .hero-right {
+  grid-column: 1 / -1;
+  width: 100%;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 14px;
@@ -441,51 +443,52 @@ body.force-pc .catalog-list {
 .spotlight-top {
   background: var(--berry);
   color: #fff;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 800;
   line-height: 1.28;
   letter-spacing: -0.01em;
-  padding: 7px 10px;
+  padding: 8px 14px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 4px;
+  gap: 6px;
 }
 .spotlight-top .spot-label {
   min-width: 0;
   overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 .spotlight-top .spot-num {
   flex-shrink: 0;
   white-space: nowrap;
 }
+/* PC·태블릿 2칸: 왼쪽 썸네일 + 오른쪽 배지·제목·가격 가로형 */
 .spotlight-body {
   display: flex;
-  flex-direction: column;
-  align-items: stretch;
-  gap: 9px;
-  padding: 10px 10px 12px;
+  flex-direction: row;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
   flex: 1;
   min-width: 0;
 }
 .spotlight-body img {
-  width: 100%;
-  height: auto;
-  aspect-ratio: 1 / 1;
-  border-radius: 12px;
+  width: 96px;
+  height: 96px;
+  border-radius: 14px;
   object-fit: cover;
+  flex-shrink: 0;
   display: block;
   background: #f4f1ea;
 }
 .spotlight-info {
   min-width: 0;
   flex: 1;
-  display: flex;
-  flex-direction: column;
 }
 .spotlight-info h3 {
-  margin: 4px 0 6px;
-  font-size: 13px;
+  margin: 4px 0 8px;
+  font-size: 15px;
   line-height: 1.32;
   display: -webkit-box;
   -webkit-line-clamp: 2;
@@ -494,29 +497,35 @@ body.force-pc .catalog-list {
 }
 .spotlight-tag {
   display: inline-block;
-  align-self: flex-start;
-  font-size: 10.5px;
+  font-size: 11px;
   font-weight: 700;
   color: var(--berry);
   background: var(--berry-soft);
-  padding: 2px 6px;
+  padding: 2px 7px;
   border-radius: 6px;
 }
 .spotlight-price {
-  margin-top: auto;
   display: flex;
   align-items: baseline;
   flex-wrap: wrap;
-  gap: 5px;
+  gap: 6px;
 }
 .spotlight-price .d {
   color: var(--berry);
   font-weight: 800;
-  font-size: 14px;
+  font-size: 16px;
 }
 .spotlight-price .p {
   font-weight: 800;
-  font-size: 17px;
+  font-size: 19px;
+}
+/* 좁아지는 태블릿 2칸(681~900px): 썸네일 88px로 줄여 가로형 유지 */
+@media (max-width: 900px) and (min-width: 681px) {
+  .spotlight-body { gap: 12px; padding: 12px; }
+  .spotlight-body img { width: 88px; height: 88px; border-radius: 12px; }
+  .spotlight-info h3 { font-size: 14px; }
+  .spotlight-price .d { font-size: 15px; }
+  .spotlight-price .p { font-size: 18px; }
 }
 /* 모바일: 1칸씩 위아래로 쌓고 가로형 카드로 */
 @media (max-width: 680px) {
@@ -524,25 +533,9 @@ body.force-pc .catalog-list {
     grid-template-columns: minmax(0, 1fr);
     gap: 12px;
   }
-  .spotlight-top {
-    font-size: 12px;
-    padding: 8px 14px;
-  }
-  .spotlight-body {
-    flex-direction: row;
-    align-items: center;
-    gap: 12px;
-    padding: 12px;
-  }
-  .spotlight-body img {
-    width: 88px;
-    height: 88px;
-    aspect-ratio: auto;
-    flex-shrink: 0;
-  }
-  .spotlight-info h3 {
-    font-size: 14px;
-  }
+  .spotlight-body { gap: 12px; padding: 12px; }
+  .spotlight-body img { width: 88px; height: 88px; border-radius: 12px; }
+  .spotlight-info h3 { font-size: 14px; }
   .spotlight-tag { font-size: 11px; }
   .spotlight-price .d { font-size: 15px; }
   .spotlight-price .p { font-size: 18px; }
@@ -551,22 +544,8 @@ body.force-mobile .hero-right {
   grid-template-columns: minmax(0, 1fr);
   gap: 12px;
 }
-body.force-mobile .spotlight-top {
-  font-size: 12px;
-  padding: 8px 14px;
-}
-body.force-mobile .spotlight-body {
-  flex-direction: row;
-  align-items: center;
-  gap: 12px;
-  padding: 12px;
-}
-body.force-mobile .spotlight-body img {
-  width: 88px;
-  height: 88px;
-  aspect-ratio: auto;
-  flex-shrink: 0;
-}
+body.force-mobile .spotlight-body { gap: 12px; padding: 12px; }
+body.force-mobile .spotlight-body img { width: 88px; height: 88px; border-radius: 12px; }
 body.force-mobile .spotlight-info h3 { font-size: 14px; }
 
 /* Shelf bar */

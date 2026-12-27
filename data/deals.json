@@ -1,12 +1,38 @@
 {
   "brand": "구름이네 특가창고",
   "tagline": "구름꿀템 · 구름살림 오늘의 쇼핑 특가",
-  "updated_at": "2026.12.27 21:29 KST",
+  "updated_at": "2026.12.28 08:23 KST",
   "home_url": "https://toss.shopping/_m/ZUtm9kSx",
   "inpock_url": "https://link.inpock.co.kr/gangyunseog937",
   "youtube_food": "https://www.youtube.com/@gangyunseog937/shorts",
   "youtube_living": "https://www.youtube.com/@구름살림937/shorts",
   "deals": [
+    {
+      "num": 43,
+      "mall": "toss",
+      "category": "food",
+      "title": "최씨네 소고기 모듬 구이 세트, 꼬들안창 200g + 토시살 300g, 500g, 1개",
+      "price": 17420,
+      "original_price": null,
+      "discount": null,
+      "rating": 3.7,
+      "reviews": 75,
+      "badges": [
+        "수입소고기세트 3위",
+        "선착순특가",
+        "60일 최저가",
+        "무료배송",
+        "내일도착"
+      ],
+      "sections": [
+        "featured",
+        "lowest",
+        "all"
+      ],
+      "unit_note": "100g당 3,484원",
+      "url": "https://toss.shopping/_m/thETdFgg",
+      "image": "assets/43.jpg"
+    },
     {
       "num": 42,
       "mall": "toss",

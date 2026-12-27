@@ -122,15 +122,20 @@
   }
 
   function filtered() {
-    const q = state.q.trim().toLowerCase().replace(/^#/, "");
+    const q = state.q.trim().toLowerCase();
+    const numMatch = q.match(/^#?(\d+)\s*번?$/);
     let list = state.deals.filter(d => {
       if (state.cat === "food" && d.category !== "food") return false;
       if (state.cat === "living" && d.category !== "living") return false;
       if (state.cat === "lowest" && !(d.sections || []).includes("lowest")) return false;
       if (state.cat === "flash" && !(d.sections || []).includes("flash")) return false;
       if (q) {
-        const hay = `${d.num} ${d.title} ${(d.badges || []).join(" ")} ${d.unit_note || ""}`.toLowerCase();
-        if (!hay.includes(q)) return false;
+        if (numMatch) {
+          if (Number(d.num) !== Number(numMatch[1])) return false;
+        } else {
+          const hay = `${d.num} ${d.title} ${(d.badges || []).join(" ")} ${d.unit_note || ""}`.toLowerCase();
+          if (!hay.includes(q.replace(/^#/, ""))) return false;
+        }
       }
       return true;
     });

@@ -1,12 +1,36 @@
 {
   "brand": "구름이네 특가창고",
   "tagline": "구름꿀템 · 구름살림 오늘의 쇼핑 특가",
-  "updated_at": "2026.12.27 08:20 KST",
+  "updated_at": "2026.12.27 21:05 KST",
   "home_url": "https://toss.shopping/_m/ZUtm9kSx",
   "inpock_url": "https://link.inpock.co.kr/gangyunseog937",
   "youtube_food": "https://www.youtube.com/@gangyunseog937/shorts",
   "youtube_living": "https://www.youtube.com/@구름살림937/shorts",
   "deals": [
+    {
+      "num": 41,
+      "mall": "toss",
+      "category": "food",
+      "title": "여수돌산 갓김치, 3kg, 1박스",
+      "price": 6750,
+      "original_price": null,
+      "discount": null,
+      "rating": 4.3,
+      "reviews": 2498,
+      "badges": [
+        "내일출발",
+        "갓김치 2위",
+        "30일 내 최저가",
+        "무료배송"
+      ],
+      "sections": [
+        "featured",
+        "all"
+      ],
+      "unit_note": "1kg당 2,250원",
+      "url": "https://toss.shopping/_m/3Y8vu27e",
+      "image": "assets/41.jpg"
+    },
     {
       "num": 40,
       "mall": "toss",

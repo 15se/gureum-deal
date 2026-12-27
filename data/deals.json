@@ -1,12 +1,37 @@
 {
   "brand": "구름이네 특가창고",
   "tagline": "구름꿀템 · 구름살림 오늘의 쇼핑 특가",
-  "updated_at": "2026.12.28 08:23 KST",
+  "updated_at": "2026.12.28 08:38 KST",
   "home_url": "https://toss.shopping/_m/ZUtm9kSx",
   "inpock_url": "https://link.inpock.co.kr/gangyunseog937",
   "youtube_food": "https://www.youtube.com/@gangyunseog937/shorts",
   "youtube_living": "https://www.youtube.com/@구름살림937/shorts",
   "deals": [
+    {
+      "num": 44,
+      "mall": "toss",
+      "category": "living",
+      "title": "파벡스 오븐형 에어프라이어 FX-231A, 18L, 아이보리 , 1개",
+      "price": 52150,
+      "original_price": 139000,
+      "discount": 62,
+      "rating": 4.6,
+      "reviews": 287,
+      "badges": [
+        "선착순특가",
+        "60일 최저가",
+        "무료배송",
+        "오늘출발"
+      ],
+      "sections": [
+        "featured",
+        "lowest",
+        "all"
+      ],
+      "unit_note": "",
+      "url": "https://toss.shopping/_m/HJuzU6w2",
+      "image": "assets/44.jpg"
+    },
     {
       "num": 43,
       "mall": "toss",

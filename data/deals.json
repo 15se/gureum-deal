@@ -1,12 +1,37 @@
 {
   "brand": "구름이네 특가창고",
   "tagline": "구름꿀템 · 구름살림 오늘의 쇼핑 특가",
-  "updated_at": "2026.12.27 21:05 KST",
+  "updated_at": "2026.12.27 21:29 KST",
   "home_url": "https://toss.shopping/_m/ZUtm9kSx",
   "inpock_url": "https://link.inpock.co.kr/gangyunseog937",
   "youtube_food": "https://www.youtube.com/@gangyunseog937/shorts",
   "youtube_living": "https://www.youtube.com/@구름살림937/shorts",
   "deals": [
+    {
+      "num": 42,
+      "mall": "toss",
+      "category": "living",
+      "title": "수뜰리에 퍼퓸 고체 탈취제, 밤쉘향, 310g, 2개",
+      "price": 7400,
+      "original_price": 21900,
+      "discount": 66,
+      "rating": 4.7,
+      "reviews": 27312,
+      "badges": [
+        "실내 탈취제 1위",
+        "30일 내 최저가",
+        "무료배송",
+        "내일도착"
+      ],
+      "sections": [
+        "featured",
+        "lowest",
+        "all"
+      ],
+      "unit_note": "1통당 3,700원",
+      "url": "https://toss.shopping/_m/XMopsJiD",
+      "image": "assets/42.jpg"
+    },
     {
       "num": 41,
       "mall": "toss",

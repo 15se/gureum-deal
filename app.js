@@ -1,9 +1,11 @@
 (() => {
+  const PAGE_SIZE = 12;
   const state = {
     deals: [],
     cat: "all",
     q: "",
-    sort: "latest"
+    sort: "latest",
+    page: 1
   };
 
   const els = {
@@ -13,6 +15,7 @@
     livingShelf: document.getElementById("livingShelf"),
     foodShelf: document.getElementById("foodShelf"),
     allGrid: document.getElementById("allGrid"),
+    pagination: document.getElementById("pagination"),
     allTitle: document.getElementById("allTitle"),
     allCount: document.getElementById("allCount"),
     emptyState: document.getElementById("emptyState"),
@@ -156,8 +159,27 @@
 
   function setCat(cat) {
     state.cat = cat;
+    state.page = 1;
     document.querySelectorAll(".shelf-tab").forEach(b => b.classList.toggle("active", b.dataset.cat === cat));
     render();
+  }
+
+  function renderPagination(totalPages) {
+    if (!els.pagination) return;
+    if (totalPages <= 1) {
+      els.pagination.hidden = true;
+      els.pagination.innerHTML = "";
+      return;
+    }
+    els.pagination.hidden = false;
+    const parts = [];
+    parts.push(`<button type="button" class="page-nav" data-page="prev" aria-label="이전 페이지" ${state.page <= 1 ? "disabled" : ""}>‹</button>`);
+    for (let p = 1; p <= totalPages; p++) {
+      const isCurrent = p === state.page;
+      parts.push(`<button type="button" class="${isCurrent ? "active" : ""}" data-page="${p}"${isCurrent ? ' aria-current="page"' : ""}>${p}</button>`);
+    }
+    parts.push(`<button type="button" class="page-nav" data-page="next" aria-label="다음 페이지" ${state.page >= totalPages ? "disabled" : ""}>›</button>`);
+    els.pagination.innerHTML = parts.join("");
   }
 
   function render() {
@@ -173,10 +195,15 @@
     }
 
     const list = filtered();
+    const total = list.length;
+    const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+    state.page = Math.min(totalPages, Math.max(1, state.page));
     els.allTitle.textContent = isDefault ? "🎁 창고 전체 목록" : "🔎 찾은 상품";
-    els.allCount.textContent = `총 ${list.length}개`;
-    els.allGrid.innerHTML = list.map(rowHTML).join("");
-    els.emptyState.hidden = list.length > 0;
+    els.allCount.textContent = `총 ${total}개`;
+    const pageList = list.slice((state.page - 1) * PAGE_SIZE, state.page * PAGE_SIZE);
+    els.allGrid.innerHTML = pageList.map(rowHTML).join("");
+    els.emptyState.hidden = total > 0;
+    renderPagination(totalPages);
   }
 
   function keepAnchor(fn) {
@@ -202,6 +229,7 @@
   document.querySelectorAll("[data-q]").forEach(btn => {
     btn.addEventListener("click", () => {
       state.q = btn.dataset.q;
+      state.page = 1;
       els.searchInput.value = btn.dataset.q;
       render();
       els.allTitle.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -210,11 +238,13 @@
 
   els.searchInput.addEventListener("input", e => {
     state.q = e.target.value;
+    state.page = 1;
     render();
   });
 
   els.clearSearch.addEventListener("click", () => {
     state.q = "";
+    state.page = 1;
     els.searchInput.value = "";
     render();
   });
@@ -222,13 +252,32 @@
   els.sortSelect.addEventListener("change", e => {
     keepAnchor(() => {
       state.sort = e.target.value;
+      state.page = 1;
       render();
     });
   });
 
+  if (els.pagination) {
+    els.pagination.addEventListener("click", e => {
+      const btn = e.target.closest("button[data-page]");
+      if (!btn || btn.disabled) return;
+      const list = filtered();
+      const totalPages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
+      let p = state.page;
+      if (btn.dataset.page === "prev") p = state.page - 1;
+      else if (btn.dataset.page === "next") p = state.page + 1;
+      else p = Number(btn.dataset.page);
+      p = Math.min(totalPages, Math.max(1, p));
+      state.page = p;
+      render();
+      els.allTitle.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  }
+
   els.resetBtn.addEventListener("click", () => {
     state.q = "";
     state.sort = "latest";
+    state.page = 1;
     els.searchInput.value = "";
     els.sortSelect.value = "latest";
     setCat("all");

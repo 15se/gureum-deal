@@ -1,12 +1,44 @@
 {
   "brand": "구름이네 특가창고",
   "tagline": "구름꿀템 · 구름살림 오늘의 쇼핑 특가",
-  "updated_at": "2026.12.29 05:18 KST",
+  "updated_at": "2026.12.29 05:34 KST",
   "home_url": "https://toss.shopping/_m/ZUtm9kSx",
   "inpock_url": "https://link.inpock.co.kr/gangyunseog937",
   "youtube_food": "https://www.youtube.com/@gangyunseog937/shorts",
   "youtube_living": "https://www.youtube.com/@구름살림937/shorts",
   "deals": [
+    {
+      "num": 48,
+      "mall": "toss",
+      "category": "living",
+      "title": "리퀴드 고농축 라벤더 세탁세제, 2.5L, 4개",
+      "price": 4435,
+      "original_price": 14900,
+      "discount": 70,
+      "rating": 4.6,
+      "reviews": 11404,
+      "badges": [
+        "액상세제 1위",
+        "30일 내 최저가"
+      ],
+      "sections": [
+        "featured",
+        "lowest",
+        "all"
+      ],
+      "unit_note": "내 할인가 · 1통당 1,109원 · 무료배송 · (주) 세탁세제",
+      "keywords": [
+        "세탁세제",
+        "액상세제",
+        "라벤더",
+        "리퀴드",
+        "구름살림",
+        "48",
+        "48번"
+      ],
+      "url": "https://toss.shopping/_m/NGDdYCjt",
+      "image": "assets/48.jpg"
+    },
     {
       "num": 47,
       "mall": "toss",

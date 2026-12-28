@@ -1,12 +1,37 @@
 {
   "brand": "구름이네 특가창고",
   "tagline": "구름꿀템 · 구름살림 오늘의 쇼핑 특가",
-  "updated_at": "2026.12.28 17:22 KST",
+  "updated_at": "2026.12.28 17:28 KST",
   "home_url": "https://toss.shopping/_m/ZUtm9kSx",
   "inpock_url": "https://link.inpock.co.kr/gangyunseog937",
   "youtube_food": "https://www.youtube.com/@gangyunseog937/shorts",
   "youtube_living": "https://www.youtube.com/@구름살림937/shorts",
   "deals": [
+    {
+      "num": 46,
+      "mall": "toss",
+      "category": "living",
+      "title": "퍼플리 고농축 섬유유연제, 핑크로즈향, 2.5L, 4개",
+      "price": 8790,
+      "original_price": 13900,
+      "discount": 36,
+      "rating": 4.5,
+      "reviews": 13239,
+      "badges": [
+        "일반 섬유유연제 4위",
+        "무료배송",
+        "무료반품",
+        "내일 도착",
+        "베스트판매자"
+      ],
+      "sections": [
+        "featured",
+        "all"
+      ],
+      "unit_note": "1통당 약 2,198원 (총 10L) · 바른하나 주식회사 (베스트판매자)",
+      "url": "https://toss.shopping/_m/FQ2u99nk",
+      "image": "assets/46.jpg"
+    },
     {
       "num": 45,
       "mall": "toss",

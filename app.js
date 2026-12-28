@@ -179,8 +179,17 @@
     els.emptyState.hidden = list.length > 0;
   }
 
+  function keepAnchor(fn) {
+    const before = els.allTitle.getBoundingClientRect().top;
+    fn();
+    const after = els.allTitle.getBoundingClientRect().top;
+    if (Math.abs(after - before) > 1) {
+      window.scrollBy(0, after - before);
+    }
+  }
+
   document.querySelectorAll(".shelf-tab").forEach(btn => {
-    btn.addEventListener("click", () => setCat(btn.dataset.cat));
+    btn.addEventListener("click", () => keepAnchor(() => setCat(btn.dataset.cat)));
   });
 
   document.querySelectorAll("[data-jump-cat]").forEach(btn => {
@@ -211,8 +220,10 @@
   });
 
   els.sortSelect.addEventListener("change", e => {
-    state.sort = e.target.value;
-    render();
+    keepAnchor(() => {
+      state.sort = e.target.value;
+      render();
+    });
   });
 
   els.resetBtn.addEventListener("click", () => {

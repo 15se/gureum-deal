@@ -1,12 +1,44 @@
 {
   "brand": "구름이네 특가창고",
   "tagline": "구름꿀템 · 구름살림 오늘의 쇼핑 특가",
-  "updated_at": "2026.12.28 17:28 KST",
+  "updated_at": "2026.12.29 05:18 KST",
   "home_url": "https://toss.shopping/_m/ZUtm9kSx",
   "inpock_url": "https://link.inpock.co.kr/gangyunseog937",
   "youtube_food": "https://www.youtube.com/@gangyunseog937/shorts",
   "youtube_living": "https://www.youtube.com/@구름살림937/shorts",
   "deals": [
+    {
+      "num": 47,
+      "mall": "toss",
+      "category": "food",
+      "title": "맛꾼 메추리알 장조림, 1kg, 2개",
+      "price": 8370,
+      "original_price": null,
+      "discount": null,
+      "rating": 4.6,
+      "reviews": 17828,
+      "badges": [
+        "조림반찬 1위",
+        "30일 내 최저가"
+      ],
+      "sections": [
+        "featured",
+        "lowest",
+        "all"
+      ],
+      "unit_note": "1kg당 4,185원 · 맛꾼 (공식·베스트판매자)",
+      "keywords": [
+        "메추리알",
+        "장조림",
+        "반찬",
+        "맛꾼",
+        "구름꿀템",
+        "47",
+        "47번"
+      ],
+      "url": "https://toss.shopping/_m/Hjko3Iyr",
+      "image": "assets/47.jpg"
+    },
     {
       "num": 46,
       "mall": "toss",

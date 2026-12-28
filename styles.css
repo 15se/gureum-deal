@@ -559,9 +559,9 @@ body.force-mobile .spotlight-info h3 { font-size: 14px; }
 }
 .shelf-tabs {
   display: flex;
+  flex-wrap: wrap;
   gap: 7px;
-  overflow-x: auto;
-  scrollbar-width: none;
+  overflow-x: visible;
   padding-bottom: 2px;
 }
 .shelf-tab {
@@ -575,6 +575,18 @@ body.force-mobile .spotlight-info h3 { font-size: 14px; }
   border-radius: 999px;
   cursor: pointer;
   white-space: nowrap;
+}
+@media (max-width: 680px) {
+  .shelf-tabs { gap: 5px; }
+  .shelf-tab { font-size: 12px; padding: 7px 9px; }
+}
+body.force-mobile .shelf-tabs {
+  width: 100%;
+  gap: 5px;
+}
+body.force-mobile .shelf-tab {
+  font-size: 12px;
+  padding: 7px 9px;
 }
 .shelf-tab.active {
   background: var(--pine);

@@ -1,12 +1,37 @@
 {
   "brand": "구름이네 특가창고",
   "tagline": "구름꿀템 · 구름살림 오늘의 쇼핑 특가",
-  "updated_at": "2026.12.28 08:38 KST",
+  "updated_at": "2026.12.28 17:22 KST",
   "home_url": "https://toss.shopping/_m/ZUtm9kSx",
   "inpock_url": "https://link.inpock.co.kr/gangyunseog937",
   "youtube_food": "https://www.youtube.com/@gangyunseog937/shorts",
   "youtube_living": "https://www.youtube.com/@구름살림937/shorts",
   "deals": [
+    {
+      "num": 45,
+      "mall": "toss",
+      "category": "food",
+      "title": "오아시스반찬 우엉채조림, 100g, 1개",
+      "price": 6200,
+      "original_price": null,
+      "discount": null,
+      "rating": 4.9,
+      "reviews": 28095,
+      "badges": [
+        "조림반찬 5위",
+        "30일 내 최저가",
+        "무료배송",
+        "베스트판매자"
+      ],
+      "sections": [
+        "featured",
+        "lowest",
+        "all"
+      ],
+      "unit_note": "주식회사 오아시스 (베스트판매자)",
+      "url": "https://toss.shopping/_m/l5eInQlf",
+      "image": "assets/45.jpg"
+    },
     {
       "num": 44,
       "mall": "toss",

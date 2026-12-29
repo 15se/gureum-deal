@@ -1,12 +1,46 @@
 {
   "brand": "구름이네 특가창고",
   "tagline": "구름꿀템 · 구름살림 오늘의 쇼핑 특가",
-  "updated_at": "2026.12.29 20:25 KST",
+  "updated_at": "2026.12.29 20:43 KST",
   "home_url": "https://toss.shopping/_m/ZUtm9kSx",
   "inpock_url": "https://link.inpock.co.kr/gangyunseog937",
   "youtube_food": "https://www.youtube.com/@gangyunseog937/shorts",
   "youtube_living": "https://www.youtube.com/@구름살림937/shorts",
   "deals": [
+    {
+      "num": 50,
+      "mall": "toss",
+      "category": "living",
+      "title": "한일의료기 전기방석 1인 황토, 1인용(45x45cm)",
+      "price": 11900,
+      "original_price": null,
+      "discount": null,
+      "rating": 4.4,
+      "reviews": 135,
+      "badges": [
+        "전기방석 3위",
+        "30일 내 최저가",
+        "무료배송"
+      ],
+      "sections": [
+        "featured",
+        "lowest",
+        "all"
+      ],
+      "unit_note": "1인용(45x45cm) · 황토 · 무료배송 · (주) 세중통상",
+      "keywords": [
+        "전기방석",
+        "한일의료기",
+        "황토",
+        "온열방석",
+        "겨울방석",
+        "구름살림",
+        "50",
+        "50번"
+      ],
+      "url": "https://toss.shopping/_m/R3IN8RFq",
+      "image": "assets/50.jpg"
+    },
     {
       "num": 49,
       "mall": "toss",

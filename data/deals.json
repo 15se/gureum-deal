@@ -1,12 +1,47 @@
 {
   "brand": "구름이네 특가창고",
   "tagline": "구름꿀템 · 구름살림 오늘의 쇼핑 특가",
-  "updated_at": "2026.12.29 05:34 KST",
+  "updated_at": "2026.12.29 20:25 KST",
   "home_url": "https://toss.shopping/_m/ZUtm9kSx",
   "inpock_url": "https://link.inpock.co.kr/gangyunseog937",
   "youtube_food": "https://www.youtube.com/@gangyunseog937/shorts",
   "youtube_living": "https://www.youtube.com/@구름살림937/shorts",
   "deals": [
+    {
+      "num": 49,
+      "mall": "toss",
+      "category": "food",
+      "title": "산과들에 윤서의달밤, 30g, 20봉",
+      "price": 11300,
+      "original_price": null,
+      "discount": null,
+      "rating": 4.7,
+      "reviews": 2757,
+      "badges": [
+        "맛밤 1위",
+        "내일도착",
+        "기간 할인",
+        "무료배송",
+        "베스트판매자"
+      ],
+      "sections": [
+        "featured",
+        "all"
+      ],
+      "unit_note": "1봉당 565원 · 무료배송 · (주) 산과들에 (공식·베스트판매자)",
+      "keywords": [
+        "윤서의달밤",
+        "달밤",
+        "맛밤",
+        "밤",
+        "산과들에",
+        "구름꿀템",
+        "49",
+        "49번"
+      ],
+      "url": "https://toss.shopping/_m/DM4QqKmu",
+      "image": "assets/49.jpg"
+    },
     {
       "num": 48,
       "mall": "toss",

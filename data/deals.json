@@ -1,12 +1,80 @@
 {
   "brand": "구름이네 특가창고",
   "tagline": "구름꿀템 · 구름살림 오늘의 쇼핑 특가",
-  "updated_at": "2026.12.30 05:35 KST",
+  "updated_at": "2026.12.30 05:40 KST",
   "home_url": "https://toss.shopping/_m/ZUtm9kSx",
   "inpock_url": "https://link.inpock.co.kr/gangyunseog937",
   "youtube_food": "https://www.youtube.com/@gangyunseog937/shorts",
   "youtube_living": "https://www.youtube.com/@구름살림937/shorts",
   "deals": [
+    {
+      "num": 54,
+      "mall": "toss",
+      "category": "living",
+      "title": "매일 앱솔루트 명작, 2단계, 800g, 1개",
+      "price": 14900,
+      "original_price": null,
+      "discount": null,
+      "rating": 4.9,
+      "reviews": 279,
+      "badges": [
+        "일반분유 2위",
+        "30일 내 최저가",
+        "무료배송",
+        "베스트판매자"
+      ],
+      "sections": [
+        "featured",
+        "lowest",
+        "all"
+      ],
+      "unit_note": "무료배송 · 매일유업 (공식·베스트판매자)",
+      "keywords": [
+        "분유",
+        "분유2단계",
+        "앱솔루트",
+        "명작",
+        "매일유업",
+        "구름살림",
+        "54",
+        "54번"
+      ],
+      "url": "https://toss.shopping/_m/VcHa8abz",
+      "image": "assets/54.jpg"
+    },
+    {
+      "num": 52,
+      "mall": "toss",
+      "category": "living",
+      "title": "앱솔루트 시작부터 프리미엄 명작 1, 800g, 1개",
+      "price": 14000,
+      "original_price": null,
+      "discount": null,
+      "rating": 5.0,
+      "reviews": 778,
+      "badges": [
+        "일반분유 1위",
+        "무료배송",
+        "베스트판매자"
+      ],
+      "sections": [
+        "featured",
+        "all"
+      ],
+      "unit_note": "무료배송 · 매일유업 (공식·베스트판매자)",
+      "keywords": [
+        "분유",
+        "분유1단계",
+        "앱솔루트",
+        "명작",
+        "매일유업",
+        "구름살림",
+        "52",
+        "52번"
+      ],
+      "url": "https://toss.shopping/_m/H80PSJbf",
+      "image": "assets/52.jpg"
+    },
     {
       "num": 51,
       "mall": "toss",

@@ -1,12 +1,48 @@
 {
   "brand": "구름이네 특가창고",
   "tagline": "구름꿀템 · 구름살림 오늘의 쇼핑 특가",
-  "updated_at": "2026.12.29 20:43 KST",
+  "updated_at": "2026.12.30 05:35 KST",
   "home_url": "https://toss.shopping/_m/ZUtm9kSx",
   "inpock_url": "https://link.inpock.co.kr/gangyunseog937",
   "youtube_food": "https://www.youtube.com/@gangyunseog937/shorts",
   "youtube_living": "https://www.youtube.com/@구름살림937/shorts",
   "deals": [
+    {
+      "num": 51,
+      "mall": "toss",
+      "category": "food",
+      "title": "소소락 우리쌀 일반미 쌀떡국떡, 1kg, 3개",
+      "price": 4990,
+      "original_price": null,
+      "discount": null,
+      "rating": 4.5,
+      "reviews": 8277,
+      "badges": [
+        "떡국떡 1위",
+        "30일 내 최저가",
+        "무료배송",
+        "내일도착",
+        "베스트판매자"
+      ],
+      "sections": [
+        "featured",
+        "lowest",
+        "all"
+      ],
+      "unit_note": "1kg당 1,663원 · 무료배송 · 주식회사 두드림 (공식·베스트판매자)",
+      "keywords": [
+        "떡국떡",
+        "쌀떡국떡",
+        "소소락",
+        "우리쌀",
+        "일반미",
+        "구름꿀템",
+        "51",
+        "51번"
+      ],
+      "url": "https://toss.shopping/_m/BkIk6xyk",
+      "image": "assets/51.jpg"
+    },
     {
       "num": 50,
       "mall": "toss",

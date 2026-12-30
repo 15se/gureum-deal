@@ -1,12 +1,44 @@
 {
   "brand": "구름이네 특가창고",
   "tagline": "구름꿀템 · 구름살림 오늘의 쇼핑 특가",
-  "updated_at": "2026.12.30 16:10 KST",
+  "updated_at": "2026.12.30 16:20 KST",
   "home_url": "https://toss.shopping/_m/ZUtm9kSx",
   "inpock_url": "https://link.inpock.co.kr/gangyunseog937",
   "youtube_food": "https://www.youtube.com/@gangyunseog937/shorts",
   "youtube_living": "https://www.youtube.com/@구름살림937/shorts",
   "deals": [
+    {
+      "num": 55,
+      "mall": "toss",
+      "category": "living",
+      "title": "덴마크목장 유기농 2단계 짜지않은 아기치즈, 17g, 10매, 6개",
+      "price": 25000,
+      "original_price": null,
+      "discount": null,
+      "rating": 5.0,
+      "reviews": 7645,
+      "badges": [
+        "유아치즈 1위",
+        "무료배송"
+      ],
+      "sections": [
+        "featured",
+        "all"
+      ],
+      "unit_note": "1매당 약 417원 · 무료배송 · 주식회사 오아시스",
+      "keywords": [
+        "아기치즈",
+        "유아치즈",
+        "덴마크목장",
+        "유기농아기치즈",
+        "짜지않은아기치즈",
+        "구름살림",
+        "55",
+        "55번"
+      ],
+      "url": "https://toss.shopping/_m/ZUoyInLw",
+      "image": "assets/55.jpg"
+    },
     {
       "num": 54,
       "mall": "toss",

@@ -1,12 +1,44 @@
 {
   "brand": "구름이네 특가창고",
   "tagline": "구름꿀템 · 구름살림 오늘의 쇼핑 특가",
-  "updated_at": "2026.12.30 16:20 KST",
+  "updated_at": "2026.12.31 06:50 KST",
   "home_url": "https://toss.shopping/_m/ZUtm9kSx",
   "inpock_url": "https://link.inpock.co.kr/gangyunseog937",
   "youtube_food": "https://www.youtube.com/@gangyunseog937/shorts",
   "youtube_living": "https://www.youtube.com/@구름살림937/shorts",
   "deals": [
+    {
+      "num": 56,
+      "mall": "toss",
+      "category": "food",
+      "title": "푸드앳홈 오징어 젓갈, 1kg, 1팩",
+      "price": 11900,
+      "original_price": null,
+      "discount": null,
+      "rating": 4.4,
+      "reviews": 6558,
+      "badges": [
+        "오징어젓 1위",
+        "무료배송"
+      ],
+      "sections": [
+        "featured",
+        "all"
+      ],
+      "unit_note": "1kg당 11,900원 · 무료배송 · 푸드앳홈 (공식 판매자)",
+      "keywords": [
+        "오징어젓갈",
+        "오징어젓",
+        "푸드앳홈",
+        "양념오징어젓",
+        "밥반찬",
+        "구름꿀템",
+        "56",
+        "56번"
+      ],
+      "url": "https://toss.shopping/_m/NzFTsbB6",
+      "image": "assets/56.jpg"
+    },
     {
       "num": 55,
       "mall": "toss",

@@ -1,7 +1,7 @@
 {
   "brand": "구름이네 특가창고",
   "tagline": "구름꿀템 · 구름살림 오늘의 쇼핑 특가",
-  "updated_at": "2026.12.30 05:40 KST",
+  "updated_at": "2026.12.30 16:10 KST",
   "home_url": "https://toss.shopping/_m/ZUtm9kSx",
   "inpock_url": "https://link.inpock.co.kr/gangyunseog937",
   "youtube_food": "https://www.youtube.com/@gangyunseog937/shorts",
@@ -41,6 +41,41 @@
       ],
       "url": "https://toss.shopping/_m/VcHa8abz",
       "image": "assets/54.jpg"
+    },
+    {
+      "num": 53,
+      "mall": "toss",
+      "category": "food",
+      "title": "꿀돼지 삼겹살, 1kg, 4팩",
+      "price": 30900,
+      "original_price": null,
+      "discount": null,
+      "rating": 4.4,
+      "reviews": 1273,
+      "badges": [
+        "선착순특가",
+        "60일 내 최저가",
+        "무료배송"
+      ],
+      "sections": [
+        "featured",
+        "flash",
+        "lowest",
+        "all"
+      ],
+      "unit_note": "1kg당 7,725원 · 무료배송 · 주식회사 한경어게인",
+      "keywords": [
+        "삼겹살",
+        "꿀돼지삼겹살",
+        "꿀돼지",
+        "생삼겹살",
+        "고기파티",
+        "구름꿀템",
+        "53",
+        "53번"
+      ],
+      "url": "https://toss.shopping/_m/5JgFLa65",
+      "image": "assets/53.jpg"
     },
     {
       "num": 52,

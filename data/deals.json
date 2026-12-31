@@ -1,12 +1,48 @@
 {
   "brand": "구름이네 특가창고",
   "tagline": "구름꿀템 · 구름살림 오늘의 쇼핑 특가",
-  "updated_at": "2027.01.01 07:06 KST",
+  "updated_at": "2027.01.01 07:21 KST",
   "home_url": "https://toss.shopping/_m/ZUtm9kSx",
   "inpock_url": "https://link.inpock.co.kr/gangyunseog937",
   "youtube_food": "https://www.youtube.com/@gangyunseog937/shorts",
   "youtube_living": "https://www.youtube.com/@구름살림937/shorts",
   "deals": [
+    {
+      "num": 61,
+      "mall": "coupang",
+      "store": "쿠팡 로켓프레시",
+      "category": "food",
+      "title": "비비고 왕교자 (냉동) 1.05kg",
+      "price": 9960,
+      "original_price": null,
+      "discount": null,
+      "rating": 4.9,
+      "reviews": 298796,
+      "badges": [
+        "쿠팡 로켓프레시"
+      ],
+      "sections": [
+        "featured",
+        "all"
+      ],
+      "unit_note": "쿠팡 로켓프레시 · 100g당 949원",
+      "keywords": [
+        "비비고",
+        "비비고왕교자",
+        "왕교자",
+        "만두",
+        "냉동만두",
+        "교자",
+        "1.05kg",
+        "로켓프레시",
+        "쿠팡",
+        "구름꿀템",
+        "61",
+        "61번"
+      ],
+      "url": "https://link.coupang.com/a/jWsScrp3Ku",
+      "image": "assets/61.jpg"
+    },
     {
       "num": 60,
       "mall": "coupang",

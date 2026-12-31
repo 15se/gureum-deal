@@ -1,12 +1,48 @@
 {
   "brand": "구름이네 특가창고",
   "tagline": "구름꿀템 · 구름살림 오늘의 쇼핑 특가",
-  "updated_at": "2026.12.31 22:37 KST",
+  "updated_at": "2027.01.01 07:06 KST",
   "home_url": "https://toss.shopping/_m/ZUtm9kSx",
   "inpock_url": "https://link.inpock.co.kr/gangyunseog937",
   "youtube_food": "https://www.youtube.com/@gangyunseog937/shorts",
   "youtube_living": "https://www.youtube.com/@구름살림937/shorts",
   "deals": [
+    {
+      "num": 60,
+      "mall": "coupang",
+      "store": "쿠팡 로켓프레시",
+      "category": "living",
+      "title": "오뚜기 흰밥 210g 24개",
+      "price": 22870,
+      "original_price": null,
+      "discount": null,
+      "rating": null,
+      "reviews": null,
+      "badges": [
+        "쿠팡 로켓프레시"
+      ],
+      "sections": [
+        "featured",
+        "all"
+      ],
+      "unit_note": "쿠팡 로켓프레시 · 새벽배송 · 개당 953원꼴",
+      "keywords": [
+        "오뚜기",
+        "오뚜기흰밥",
+        "오뚜기밥",
+        "흰밥",
+        "즉석밥",
+        "210g",
+        "24개",
+        "로켓프레시",
+        "쿠팡",
+        "구름살림",
+        "60",
+        "60번"
+      ],
+      "url": "https://link.coupang.com/a/jWrJLt62i4",
+      "image": "assets/60.jpg"
+    },
     {
       "num": 59,
       "mall": "coupang",

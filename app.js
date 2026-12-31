@@ -73,7 +73,7 @@
         <div class="spotlight-body">
           <img src="${deal.image}" alt="${deal.title}">
           <div class="spotlight-info">
-            <span class="spotlight-tag">${deal.category === "living" ? "구름살림" : "구름꿀템"}</span>
+            <span class="spotlight-tag">${deal.category === "living" ? "구름살림" : "구름꿀템"}${deal.store ? ` · ${deal.store}` : ""}</span>
             <h3>${deal.title}</h3>
             <div class="spotlight-price">
               ${deal.discount ? `<span class="d">${deal.discount}%</span>` : ""}
@@ -117,6 +117,7 @@
           <div class="lr-badges">
             <span class="mini-tag num">#${d.num}</span>
             <span class="mini-tag">${chLabel}</span>
+            ${d.store ? `<span class="mini-tag">${d.store}</span>` : ""}
             ${extraBadges}
           </div>
           <div class="lr-title">${d.title}</div>

@@ -1,12 +1,49 @@
 {
   "brand": "구름이네 특가창고",
   "tagline": "구름꿀템 · 구름살림 오늘의 쇼핑 특가",
-  "updated_at": "2026.12.31 22:20 KST",
+  "updated_at": "2026.12.31 22:37 KST",
   "home_url": "https://toss.shopping/_m/ZUtm9kSx",
   "inpock_url": "https://link.inpock.co.kr/gangyunseog937",
   "youtube_food": "https://www.youtube.com/@gangyunseog937/shorts",
   "youtube_living": "https://www.youtube.com/@구름살림937/shorts",
   "deals": [
+    {
+      "num": 59,
+      "mall": "coupang",
+      "store": "쿠팡 로켓배송",
+      "category": "living",
+      "title": "샤프란 아우라 드라이 건조기 전용 섬유유연시트 스윗만다린&피오니 120매",
+      "price": 12670,
+      "original_price": null,
+      "discount": null,
+      "rating": null,
+      "reviews": null,
+      "badges": [
+        "쿠팡 로켓배송"
+      ],
+      "sections": [
+        "featured",
+        "all"
+      ],
+      "unit_note": "쿠팡 로켓배송 · 스윗만다린&피오니 120매",
+      "keywords": [
+        "샤프란",
+        "샤프란아우라",
+        "아우라드라이",
+        "드라이시트",
+        "섬유유연시트",
+        "건조기시트",
+        "스윗만다린",
+        "피오니",
+        "120매",
+        "쿠팡",
+        "구름살림",
+        "59",
+        "59번"
+      ],
+      "url": "https://link.coupang.com/a/jVR2NqdDA4",
+      "image": "assets/59.jpg"
+    },
     {
       "num": 58,
       "mall": "coupang",

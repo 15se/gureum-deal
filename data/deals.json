@@ -1,12 +1,47 @@
 {
   "brand": "구름이네 특가창고",
   "tagline": "구름꿀템 · 구름살림 오늘의 쇼핑 특가",
-  "updated_at": "2027.01.01 19:28 KST",
+  "updated_at": "2027.01.01 20:08 KST",
   "home_url": "https://toss.shopping/_m/ZUtm9kSx",
   "inpock_url": "https://link.inpock.co.kr/gangyunseog937",
   "youtube_food": "https://www.youtube.com/@gangyunseog937/shorts",
   "youtube_living": "https://www.youtube.com/@구름살림937/shorts",
   "deals": [
+    {
+      "num": 63,
+      "mall": "coupang",
+      "store": "쿠팡 로켓배송",
+      "category": "living",
+      "title": "비비고 사골곰탕, 500g, 4개",
+      "price": 4360,
+      "original_price": null,
+      "discount": null,
+      "rating": 4.8,
+      "reviews": 209388,
+      "badges": [
+        "쿠팡 로켓배송"
+      ],
+      "sections": [
+        "featured",
+        "all"
+      ],
+      "unit_note": "쿠팡 로켓배송 · 1팩당 1,090원",
+      "keywords": [
+        "비비고",
+        "사골곰탕",
+        "곰탕",
+        "사골",
+        "500g",
+        "4개",
+        "로켓배송",
+        "쿠팡",
+        "구름살림",
+        "63",
+        "63번"
+      ],
+      "url": "https://link.coupang.com/a/jXkDN7TRcW",
+      "image": "assets/63.jpg"
+    },
     {
       "num": 62,
       "mall": "coupang",

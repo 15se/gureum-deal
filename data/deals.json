@@ -1,12 +1,86 @@
 {
   "brand": "구름이네 특가창고",
   "tagline": "구름꿀템 · 구름살림 오늘의 쇼핑 특가",
-  "updated_at": "2027.01.01 20:08 KST",
+  "updated_at": "2027.01.02 07:12 KST",
   "home_url": "https://toss.shopping/_m/ZUtm9kSx",
   "inpock_url": "https://link.inpock.co.kr/gangyunseog937",
   "youtube_food": "https://www.youtube.com/@gangyunseog937/shorts",
   "youtube_living": "https://www.youtube.com/@구름살림937/shorts",
   "deals": [
+    {
+      "num": 65,
+      "mall": "coupang",
+      "store": "쿠팡 로켓프레시",
+      "category": "living",
+      "title": "곰곰 옛날 사각 어묵 240g 4개",
+      "price": 5270,
+      "original_price": null,
+      "discount": null,
+      "rating": 4.7,
+      "reviews": 24100,
+      "badges": [
+        "쿠팡 로켓프레시"
+      ],
+      "sections": [
+        "featured",
+        "all"
+      ],
+      "unit_note": "쿠팡 로켓프레시 · 100g당 549원",
+      "keywords": [
+        "곰곰",
+        "곰곰옛날사각어묵",
+        "옛날사각어묵",
+        "사각어묵",
+        "어묵",
+        "240g",
+        "4개",
+        "로켓프레시",
+        "쿠팡",
+        "구름살림",
+        "65",
+        "65번"
+      ],
+      "url": "https://link.coupang.com/a/jXnn8Iakou",
+      "image": "assets/65.jpg"
+    },
+    {
+      "num": 64,
+      "mall": "coupang",
+      "store": "쿠팡 로켓프레시",
+      "category": "food",
+      "title": "알찬해 바로바로 낙새우 볶음 (냉동) 450g 1개",
+      "price": 12100,
+      "original_price": null,
+      "discount": null,
+      "rating": 4.7,
+      "reviews": 25624,
+      "badges": [
+        "쿠팡 로켓프레시"
+      ],
+      "sections": [
+        "featured",
+        "all"
+      ],
+      "unit_note": "쿠팡 로켓프레시 · 와우 로켓프레시",
+      "keywords": [
+        "알찬해",
+        "알찬해바로바로",
+        "낙새우",
+        "낙새우볶음",
+        "볶음",
+        "새우",
+        "냉동",
+        "450g",
+        "1개",
+        "로켓프레시",
+        "쿠팡",
+        "구름꿀템",
+        "64",
+        "64번"
+      ],
+      "url": "https://link.coupang.com/a/jXnfldiioS",
+      "image": "assets/64.jpg"
+    },
     {
       "num": 63,
       "mall": "coupang",

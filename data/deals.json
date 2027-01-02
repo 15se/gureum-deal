@@ -1,12 +1,87 @@
 {
   "brand": "구름이네 특가창고",
   "tagline": "구름꿀템 · 구름살림 오늘의 쇼핑 특가",
-  "updated_at": "2027.01.02 07:12 KST",
+  "updated_at": "2027.01.02 17:00 KST",
   "home_url": "https://toss.shopping/_m/ZUtm9kSx",
   "inpock_url": "https://link.inpock.co.kr/gangyunseog937",
   "youtube_food": "https://www.youtube.com/@gangyunseog937/shorts",
   "youtube_living": "https://www.youtube.com/@구름살림937/shorts",
   "deals": [
+    {
+      "num": 67,
+      "mall": "coupang",
+      "store": "쿠팡 로켓프레시",
+      "category": "living",
+      "title": "에스앤비 골든 카레 중간매운맛 220g 2개",
+      "price": 4980,
+      "original_price": null,
+      "discount": null,
+      "rating": 4.8,
+      "reviews": 4128,
+      "badges": [
+        "쿠팡 로켓프레시",
+        "30일 내 최저가"
+      ],
+      "sections": [
+        "featured",
+        "lowest",
+        "all"
+      ],
+      "unit_note": "쿠팡 로켓프레시 · 100g당 1,132원",
+      "keywords": [
+        "에스앤비",
+        "에스앤비골든카레",
+        "골든카레",
+        "카레",
+        "중간매운맛",
+        "220g",
+        "2개",
+        "로켓프레시",
+        "쿠팡",
+        "구름살림",
+        "67",
+        "67번"
+      ],
+      "url": "https://link.coupang.com/a/jYMoxDdNPE",
+      "image": "assets/67.jpg"
+    },
+    {
+      "num": 66,
+      "mall": "coupang",
+      "store": "쿠팡 로켓프레시",
+      "category": "food",
+      "title": "비비고 소고기 미역국 500g 2개",
+      "price": 6480,
+      "original_price": null,
+      "discount": null,
+      "rating": 4.8,
+      "reviews": 14013,
+      "badges": [
+        "쿠팡 로켓프레시",
+        "30일 내 최저가"
+      ],
+      "sections": [
+        "featured",
+        "lowest",
+        "all"
+      ],
+      "unit_note": "쿠팡 로켓프레시 · 100g당 648원",
+      "keywords": [
+        "비비고",
+        "비비고소고기미역국",
+        "소고기미역국",
+        "미역국",
+        "500g",
+        "2개",
+        "로켓프레시",
+        "쿠팡",
+        "구름꿀템",
+        "66",
+        "66번"
+      ],
+      "url": "https://link.coupang.com/a/jYMjDBC2Ka",
+      "image": "assets/66.jpg"
+    },
     {
       "num": 65,
       "mall": "coupang",
